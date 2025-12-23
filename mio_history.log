@@ -1,0 +1,61 @@
+[2025-12-19 20:05:47] [TOOL: PLOT] C:/Users/Rommel/Desktop/data.csv (bar)
+[2025-12-19 20:10:10] [TOOL: MOVE] C:\Users\YourUsername\Desktop\Mio_Screenshot_1 -> Desktop/Mio_Screenshot
+[2025-12-19 20:13:32] [TOOL: MOVE] C:/Users/Rommel/Pictures/Mio_Screenshot_1 -> Desktop/Mio_Screenshot
+[2025-12-19 20:14:16] [TOOL: MOVE] Desktop/Mio_Screenshot_1 -> Desktop/Mio_Screenshot
+[2025-12-19 20:17:50] [TOOL: MOVE] C:/Users/Rommel/Pictures/Mio_Screenshot_1 -> C:/Users/Rommel/Desktop/Mio_Screenshot
+[2025-12-19 20:26:35] [TOOL: MOVE] Mio_Screenshot_1 -> Desktop/Mio_Screenshot/Folder/
+[2025-12-19 20:26:35] [TOOL: UTIL] processes 
+[2025-12-19 20:30:50] [TOOL: MOVE] C:/Users/Admin/Mio_Screenshot_1 -> Desktop\OneDrive\Mio Screenshot
+[2025-12-19 20:31:26] [TOOL: UTIL] screenshot 
+[2025-12-19 20:31:46] [TOOL: MOVE] C:/Users/Admin/Desktop/OneDrive/Mio Screenshot_1 -> Desktop\OneDrive\Mio Screenshot
+[2025-12-19 20:31:59] [TOOL: MOVE] C:/Users/Admin/Desktop/OneDrive/Mio Screenshot_1 -> Desktop\OneDrive\Mio Screenshot
+[2025-12-19 20:44:08] [TOOL: MOVE] C:/Users/Rommel/Pictures/Mio_Screenshot_1 -> Desktop
+[2025-12-19 20:45:01] [TOOL: MOVE] C:/Users/Rommel/Pictures/Mio_Screenshot_10 -> Desktop
+[2025-12-19 20:47:49] [TOOL: MOVE] C:/Users/Rommel/Pictures/Mio_Screenshot_1 -> Desktop
+[2025-12-19 20:49:26] [TOOL: MOVE] C:/Users/Rommel/Pictures/Mio_Screenshot_1 -> C:/Users/Rommel/Desktop/Mio_Screenshot
+[2025-12-19 22:15:54] [TOOL: TEMPLATE] BlogApp (python-basic)
+[2025-12-19 22:38:57] [TOOL: UTIL] git init && git add . 
+[2025-12-19 22:38:57] [TOOL: UTIL] git checkout -b gh-pages && git add . && git commit -m "Initial commit of BlogApp" 
+[2025-12-19 22:38:57] [TOOL: MKDIR] cd BlogApp
+[2025-12-19 22:53:19] [TOOL: CD] BlogApp
+[2025-12-19 22:58:50] [TOOL: CD] blog
+[2025-12-19 23:23:57] [TOOL: CD] MyProjects
+[2025-12-19 23:23:57] [TOOL: MKDIR] .git
+[2025-12-19 23:50:40] [TOOL: UTIL] file 
+[2025-12-19 23:54:13] [TOOL: MKDIR] Mio_Screenshot
+[2025-12-19 23:59:53] [TOOL: MOVE] screenshot_2 -> /Mio/Screenshot
+[2025-12-20 00:05:54] [TOOL: MOVE] "screenshot 2" -> Mio_Screenshot
+[2025-12-20 00:06:48] [TOOL: MOVE] "screenshot 2" -> Mio_Screenshot
+[2025-12-20 00:07:41] [TOOL: MOVE] Mio_screenshot_2 -> Mio_Screenshot
+[2025-12-20 00:09:12] [TOOL: MOVE] . Let me see... *tap tap*
+
+[MOVE] Mio_screenshot_2 -> Mio_Screenshot
+[2025-12-20 00:09:52] [TOOL: MOVE] Mio_screenshot_2 -> Mio_Screenshot
+[2025-12-20 00:10:24] [TOOL: MOVE] "C:\Users\YourUsername\Desktop\Mio_screenshot_2" -> "C:\Users\YourUsername\Desktop\Mio_Screenshot"
+[2025-12-20 00:10:53] [TOOL: MOVE] "Mio_screenshot_2" -> "Mio_Screenshot"
+[2025-12-20 00:12:00] [TOOL: MOVE] "Mio_screenshot_3" -> "Mio_Screenshot"
+[2025-12-20 00:14:23] [TOOL: MOVE] Mio_screenshot_2 -> Mio_Screenshot
+[2025-12-20 19:00:48] [TOOL: UTIL] command processes
+[2025-12-20 19:02:43] [TOOL: MOVE] Mio_screenshot_2 -> screenshots
+[2025-12-20 19:16:51] [TOOL: TEMPLATE] blog (flask-app)
+[2025-12-20 23:06:50] [TOOL: DOWNLOAD] mode - https://youtu.be/ugXVg-Qf_k8
+[2025-12-20 23:10:57] [TOOL: UTIL] snapshot 
+[2025-12-20 23:19:57] [TOOL: UTIL] screenshot 
+[2025-12-20 23:59:58] [TOOL: UTIL] screenshot 
+[2025-12-21 00:07:51] [TOOL: UTIL] screenshot 
+[2025-12-21 00:14:36] [TOOL: UTIL] screenshot 
+[2025-12-21 00:20:51] [TOOL: MOVE] Mio_Snap_1.png -> pic
+[2025-12-21 01:10:12] [TOOL: DOWNLOAD] mode - url
+[2025-12-21 09:24:31] [TOOL: DOWNLOAD] video - https://youtu.be/0VEWb2dcicI
+[2025-12-21 09:33:04] [TOOL: DOWNLOAD] video - https://youtu.be/0VEWb2dcicI
+[2025-12-21 09:51:43] [TOOL: DOWNLOAD] video - https://youtu.be/0VEWb2dcicI
+[2025-12-21 09:53:07] [TOOL: DOWNLOAD] video - url
+[2025-12-21 10:07:21] [TOOL: DOWNLOAD] video - ** https://youtu.be/sHA7CXeRKis
+[2025-12-21 11:04:28] [TOOL: DOWNLOAD] video - https://youtu.be/0VEWb2dcicI
+[2025-12-21 11:06:47] [TOOL: DOWNLOAD] video - url
+[2025-12-21 11:12:35] [TOOL: DOWNLOAD] video - https://youtu.be/0VEWb2dcicI
+[2025-12-21 11:19:30] [TOOL: DOWNLOAD] video - https://youtu.be/0VEWb2dcicI
+[2025-12-21 11:23:32] [TOOL: MOVE] Sirius -> other_videos
+[2025-12-21 11:24:49] [TOOL: MOVE] Sirius -> Mio_Downloads
+[2025-12-21 11:25:11] [TOOL: UTIL] screenshot 
+[2025-12-21 18:09:33] [TOOL: MOVE] ./pics -> ./MIO_Snap_1
